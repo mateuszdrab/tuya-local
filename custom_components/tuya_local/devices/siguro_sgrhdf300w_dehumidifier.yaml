@@ -17,6 +17,10 @@ products:
   - id: v8eojmxqqkjihmj8
     manufacturer: Andersson
     model: DHF-20
+  - id: qauumwl4gdyaf7xg
+    manufacturer: ProBreeze
+    model: Pro Breeze 40L Compressor Dehumidifier
+    model_id: PB-D-32W-W
 entities:
   - entity: humidifier
     class: dehumidifier
